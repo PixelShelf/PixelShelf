@@ -2,10 +2,11 @@
   "latest_version_code": 29,
   "messages": [
     {
-      "id": "20261209-201457",
-      "title": "New Update",
-      "body": "Minor bug fixes.",
-      "expires_at": "2026-12-20",
+      "id": "20261221-132525",
+      "title": "News for Christmas",
+      "body": "PixelShelf now has a personalised news feed just for you. Select from suggested feeds or even add you own. Check out the new news feed button.",
+      "notify": true,
+      "expires_at": "2027-01-01",
       "action": "update"
     }
   ]
